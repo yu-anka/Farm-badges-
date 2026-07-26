@@ -1,2 +1,2 @@
 # Farm-badges
-As the name suggests :v
+As the name suggests 🩹
