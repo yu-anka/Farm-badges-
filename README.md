@@ -1,1 +1,2 @@
-# Farm-badges-
+# Farm-badges
+As the name suggests :v
